@@ -1,0 +1,21 @@
+# AWS evidence
+evidence/
+
+# Generated deployment artifacts
+*.zip
+
+# Account-specific generated configurations
+dlq-policy.json
+dlq-attributes.json
+target.json
+lab05-resources.env
+
+# Local secrets and environment
+.env
+.env.*
+*.pem
+*.key
+*.log
+
+__pycache__/
+*.pyc
