@@ -1,0 +1,18 @@
+# AWS incident evidence
+evidence/
+
+# Account-specific queue policies
+sqs-policy-healthy.json
+sqs-policy-faulty.json
+dlq-policy.json
+queue-attributes.json
+dlq-attributes.json
+
+# Local resource environment
+lab06-resources.env
+
+.env
+.env.*
+*.log
+*.pem
+*.key
