@@ -1,0 +1,17 @@
+evidence/
+
+# Generated AWS policies and configuration
+sqs-policy.json
+dlq-policy.json
+queue-attributes.json
+dlq-attributes.json
+lab03-resources.env
+
+.env
+.env.*
+*.log
+*.pem
+*.key
+
+__pycache__/
+*.pyc

@@ -1,0 +1,4 @@
+{
+  "source": ["com.lab03.orders"],
+  "detail-type": ["OrderCreated"]
+}
