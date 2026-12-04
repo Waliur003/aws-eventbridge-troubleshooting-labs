@@ -1,0 +1,20 @@
+evidence/
+
+# Generated account-specific IAM policies
+scheduler-policy-healthy.json
+scheduler-policy-faulty.json
+
+# Generated target configurations
+target-baseline.json
+target-fault.json
+target-recovery.json
+
+# Local environment
+lab04-resources.env
+.env
+.env.*
+
+# Logs and secrets
+*.log
+*.pem
+*.key
