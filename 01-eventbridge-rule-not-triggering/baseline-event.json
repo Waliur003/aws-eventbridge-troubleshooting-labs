@@ -1,0 +1,8 @@
+[
+  {
+    "Source": "com.lab01.orders",
+    "DetailType": "OrderCreated",
+    "Detail": "{\"order_id\":\"ORD-1001\",\"status\":\"CREATED\"}",
+    "EventBusName": ""
+  }
+]

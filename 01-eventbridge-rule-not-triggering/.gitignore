@@ -1,0 +1,16 @@
+# Private AWS evidence
+evidence/
+
+# Generated account-specific policies
+sqs-queue-policy.json
+queue-attributes.json
+
+# Environment variables
+lab01-resources.env
+.env
+.env.*
+
+# Logs and credentials
+*.log
+*.pem
+*.key
