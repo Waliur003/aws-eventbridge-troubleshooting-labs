@@ -1,0 +1,7 @@
+{
+  "source": ["com.lab02.orders"],
+  "detail-type": ["ordercreated"],
+  "detail": {
+    "status": ["CREATED"]
+  }
+}

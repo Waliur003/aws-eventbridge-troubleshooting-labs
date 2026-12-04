@@ -1,0 +1,19 @@
+# AWS evidence
+evidence/
+
+# Generated account-specific policies
+sqs-queue-policy.json
+queue-attributes.json
+lab02-resources.env
+
+# Local environment
+.env
+.env.*
+
+# Logs and sensitive files
+*.log
+*.pem
+*.key
+
+__pycache__/
+*.pyc
