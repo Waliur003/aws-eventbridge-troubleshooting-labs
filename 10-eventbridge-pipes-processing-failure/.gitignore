@@ -1,0 +1,17 @@
+evidence/
+
+# Account-specific generated configurations
+role-trust.json
+policy-healthy.json
+policy-faulty.json
+source-redrive.json
+source-attributes.json
+pipe-source-parameters.json
+pipe-log-configuration.json
+lab10-resources.env
+
+.env
+.env.*
+*.log
+*.pem
+*.key
