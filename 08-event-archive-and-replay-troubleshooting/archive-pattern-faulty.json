@@ -1,0 +1,4 @@
+{
+  "source": ["com.lab08.payments"],
+  "detail-type": ["PaymentFailed"]
+}

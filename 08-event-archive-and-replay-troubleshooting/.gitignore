@@ -1,0 +1,14 @@
+evidence/
+
+# Generated account-specific files
+queue-policy.json
+queue-attributes.json
+target.json
+replay-destination.json
+lab08-resources.env
+
+.env
+.env.*
+*.log
+*.pem
+*.key
