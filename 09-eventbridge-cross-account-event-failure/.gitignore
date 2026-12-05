@@ -1,0 +1,20 @@
+evidence/
+
+# Generated AWS account-specific policies
+source-role-trust.json
+source-role-policy.json
+destination-queue-policy.json
+destination-queue-attributes.json
+destination-bus-policy.json
+dlq-policy.json
+dlq-attributes.json
+source-target.json
+destination-target.json
+
+lab09-resources.env
+
+.env
+.env.*
+*.log
+*.pem
+*.key
