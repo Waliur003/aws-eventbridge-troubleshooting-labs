@@ -1,0 +1,21 @@
+evidence/
+
+# Generated account-specific policies
+queue-policy-healthy.json
+queue-policy-faulty.json
+dlq-policy-healthy.json
+dlq-policy-faulty.json
+queue-attributes.json
+dlq-attributes.json
+
+# Generated target configuration
+target.json
+
+# Environment
+lab07-resources.env
+.env
+.env.*
+
+*.log
+*.pem
+*.key
